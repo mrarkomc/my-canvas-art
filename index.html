@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NeuroLogica Site Preparation: Floor & Structure Focus</title>
+    <title>NeuroLogica Site Preparation: Floor & Power Focus</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
@@ -43,10 +43,6 @@
             0%, 100% { transform: translateX(-50%) translateY(-50%); }
             50% { transform: translateX(-45%) translateY(-50%); }
         }
-        .marker-line {
-            border-left: 1px solid rgba(0,0,0,0.3);
-            border-right: 1px solid rgba(0,0,0,0.3);
-        }
     </style>
 </head>
 <body class="text-slate-800">
@@ -58,15 +54,14 @@
             <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-2 tracking-tight">Site Preparation Essentials</h1>
             <p class="text-xl font-medium text-orange-500 mb-6">NeuroLogica Mobile CT Scanners</p>
             <p class="text-slate-600 max-w-3xl mx-auto text-lg leading-relaxed">
-                A definitive guide to the physical, structural, and environmental requirements for deploying CereTom, OmniTom, and BodyTom systems. 
-                <span class="font-bold text-slate-800">Focus: Structural Integrity & Floor Specifications.</span>
+                A definitive guide to the physical, structural, and electrical requirements for CereTom, OmniTom, and BodyTom systems.
             </p>
         </header>
 
         <!-- Main Layout -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
 
-            <!-- Section 1: System Weights & Floor Loading (Chart + Detail) -->
+            <!-- Section 1: System Weights & Floor Loading -->
             <div class="lg:col-span-8 bg-white rounded-2xl shadow-lg p-6 border-l-8 border-orange-500">
                 <div class="mb-6">
                     <h3 class="text-2xl font-bold text-slate-800 flex items-center">
@@ -74,7 +69,7 @@
                         System Weight & Floor Loading
                     </h3>
                     <p class="text-slate-600 mt-2">
-                        Mobile CT scanners are dense. Floors and elevators must support significant static and dynamic loads. The chart highlights the <strong>System Total Weight</strong> to justify the stringent floor loading requirements.
+                        Scanners impose significant static and dynamic loads. The chart highlights <strong>System Total Weight</strong> to justify floor loading requirements.
                     </p>
                 </div>
 
@@ -89,29 +84,28 @@
                     <!-- Floor Loading Specs -->
                     <div class="bg-orange-50 rounded-xl p-6 border border-orange-100 h-full flex flex-col justify-center">
                         <div class="mb-6">
-                            <h4 class="text-lg font-bold text-orange-900 mb-1">Min. Floor Loading Capacity</h4>
+                            <h4 class="text-lg font-bold text-orange-900 mb-1">Min. Floor Loading</h4>
                             <div class="flex items-baseline">
                                 <span class="text-4xl font-extrabold text-orange-600">>500</span>
                                 <span class="text-xl font-bold text-orange-600 ml-1">kg/m²</span>
                             </div>
-                            <p class="text-xs text-orange-700 mt-1 opacity-80">(approx. 100 lbs/ft²)</p>
                         </div>
                         
                         <div class="space-y-3">
                             <div class="flex items-start">
                                 <div class="bg-orange-200 text-orange-700 font-bold rounded px-2 py-0.5 text-xs mt-0.5 mr-2">CRITICAL</div>
-                                <p class="text-sm text-slate-700"><strong>BodyTom</strong> requires special attention due to high point loading (Total weight ~1600kg).</p>
+                                <p class="text-sm text-slate-700"><strong>BodyTom</strong> requires special attention due to high point loading (~1600kg total).</p>
                             </div>
                             <div class="flex items-start">
                                 <div class="bg-orange-200 text-orange-700 font-bold rounded px-2 py-0.5 text-xs mt-0.5 mr-2">PATHWAY</div>
-                                <p class="text-sm text-slate-700">Ensure the <strong>entire transport route</strong> (elevators, corridors) meets these specs, not just the scan room.</p>
+                                <p class="text-sm text-slate-700">Ensure the <strong>entire transport route</strong> meets these specs.</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Section 2: Floor Levelness & Surface (Visuals) -->
+            <!-- Section 2: Floor Levelness & Surface -->
             <div class="lg:col-span-4 bg-white rounded-2xl shadow-lg p-6 border-l-8 border-blue-500 flex flex-col justify-between">
                 <div>
                     <h3 class="text-xl font-bold text-slate-800 flex items-center mb-4">
@@ -119,22 +113,17 @@
                         Floor Levelness & Surface
                     </h3>
                     <p class="text-slate-600 text-sm mb-6">
-                        The internal drive system relies on a flat, hard surface for precise movement during helical scanning.
+                        The drive system relies on a flat, hard surface for precise helical scanning.
                     </p>
                 </div>
 
                 <!-- Spirit Level Viz -->
                 <div class="bg-slate-100 rounded-xl p-6 mb-6 text-center">
                     <h4 class="text-sm font-bold text-slate-500 uppercase tracking-wider mb-3">Flatness Tolerance</h4>
-                    
-                    <!-- CSS Spirit Level -->
                     <div class="spirit-level h-12 w-full rounded-full relative mb-2">
-                        <!-- Markers -->
                         <div class="absolute top-0 bottom-0 left-1/2 -ml-8 w-16 border-l-2 border-r-2 border-slate-400 opacity-50"></div>
-                        <!-- Bubble -->
                         <div class="spirit-bubble w-12 h-8 rounded-full absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     </div>
-                    
                     <div class="flex justify-between text-xs font-bold text-slate-500 mt-2 px-2">
                         <span>&lt; 1 Degree Slope</span>
                         <span>&lt; 3mm per 3m</span>
@@ -143,120 +132,43 @@
 
                 <!-- Surface Material Viz -->
                 <div class="bg-blue-50 rounded-xl p-4 border border-blue-100">
-                    <h4 class="text-blue-900 font-bold text-sm mb-2">Surface Material Requirements</h4>
+                    <h4 class="text-blue-900 font-bold text-sm mb-2">Requirements</h4>
                     <ul class="space-y-2">
                         <li class="flex items-center text-sm text-blue-800">
                             <span class="w-4 h-4 bg-green-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-2">✓</span>
                             <span>Concrete / Hard Tile / Vinyl</span>
-                        </li>
-                        <li class="flex items-center text-sm text-blue-800">
-                            <span class="w-4 h-4 bg-green-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-2">✓</span>
-                            <span>Seamless Flooring (Recommended)</span>
                         </li>
                         <li class="flex items-center text-sm text-red-600 font-semibold">
                             <span class="w-4 h-4 bg-red-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-2">✕</span>
                             <span>NO Carpet or Soft Rubber</span>
                         </li>
                     </ul>
-                    <p class="text-xs text-blue-600 mt-2 italic">
-                        *Soft floors cause increased rolling resistance and potential image artifacts.
-                    </p>
                 </div>
             </div>
 
-            <!-- Section 3: Room Dimensions (Chart) -->
-            <div class="lg:col-span-6 bg-white rounded-2xl shadow-lg p-6 border-t-4 border-indigo-500">
-                <div class="mb-4">
-                    <h3 class="text-xl font-bold text-slate-800 mb-1">Minimum Room Area</h3>
-                    <p class="text-xs text-slate-500">Operational footprint including staff safety zones.</p>
-                </div>
-                <div class="chart-container" style="height: 250px;">
-                    <canvas id="roomSizeChart"></canvas>
-                </div>
-            </div>
-
-            <!-- Section 4: Physical Access (HTML Viz) -->
-            <div class="lg:col-span-6 bg-white rounded-2xl shadow-lg p-6 border-t-4 border-indigo-500">
-                 <div class="mb-4">
-                    <h3 class="text-xl font-bold text-slate-800 mb-1">Doorway Dimensions</h3>
-                    <p class="text-xs text-slate-500">Clearance for scanner transport.</p>
-                </div>
-                
-                <div class="flex items-end justify-center h-64 bg-slate-50 rounded-xl border border-slate-100 relative overflow-hidden">
-                    <div class="door-frame w-40 h-56 bg-white relative flex flex-col justify-end items-center shadow-inner">
-                        <div class="absolute top-0 w-full text-center border-b border-dashed border-slate-400 py-1">
-                            <span class="bg-white px-1 text-xs font-bold text-slate-700">Min 1.2m</span>
-                        </div>
-                        <div class="absolute left-0 h-full flex items-center border-r border-dashed border-slate-400 pl-1">
-                             <span class="bg-white px-1 text-xs font-bold text-slate-700 -rotate-90">Min 2.1m</span>
-                        </div>
-                        <!-- Scanner Silhouette -->
-                        <div class="w-28 h-32 bg-indigo-500 opacity-20 rounded-t-lg mx-auto mb-0"></div>
-                        <div class="text-[10px] text-slate-400 font-bold mb-1">SCANNER</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Section 5: Environmental (CSS Gauges) -->
-            <div class="lg:col-span-12 bg-white rounded-2xl shadow-lg p-6 border-t-4 border-emerald-500">
-                <h3 class="text-xl font-bold text-slate-800 mb-6 flex items-center">
-                    <span class="bg-emerald-100 text-emerald-600 rounded-lg px-3 py-1 mr-3 text-lg">03</span>
-                    Environmental Control
-                </h3>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <!-- Temperature -->
-                    <div>
-                        <div class="flex justify-between mb-2">
-                            <span class="font-bold text-slate-700">Temperature</span>
-                            <span class="font-bold text-emerald-600">18°C - 24°C</span>
-                        </div>
-                        <div class="w-full bg-slate-200 rounded-full h-8 relative overflow-hidden shadow-inner">
-                            <div class="absolute top-0 left-0 h-full w-full bg-gradient-to-r from-blue-300 via-emerald-400 to-red-300"></div>
-                            <div class="absolute top-0 bottom-0 left-[35%] w-[30%] bg-white opacity-30 border-x-2 border-white"></div>
-                            <div class="absolute inset-0 flex items-center justify-center">
-                                <span class="text-xs font-bold text-white drop-shadow-md">Optimal Zone</span>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-500 mt-2">Heat output must be managed by HVAC.</p>
-                    </div>
-
-                    <!-- Humidity -->
-                    <div>
-                        <div class="flex justify-between mb-2">
-                            <span class="font-bold text-slate-700">Humidity</span>
-                            <span class="font-bold text-blue-600">30% - 70%</span>
-                        </div>
-                        <div class="w-full bg-slate-200 rounded-full h-8 relative overflow-hidden shadow-inner">
-                            <div class="absolute top-0 left-0 h-full w-full bg-gradient-to-r from-slate-300 via-blue-400 to-blue-800"></div>
-                            <div class="absolute top-0 bottom-0 left-[30%] w-[40%] bg-white opacity-30 border-x-2 border-white"></div>
-                             <div class="absolute inset-0 flex items-center justify-center">
-                                <span class="text-xs font-bold text-white drop-shadow-md">Non-Condensing</span>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-500 mt-2">Critical to prevent electrostatic discharge or corrosion.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Section 6: Power & Network (Grid) -->
+            <!-- Section 3: Power & Network (Updated) -->
             <div class="lg:col-span-12">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <!-- Power -->
+                    <!-- Power (Updated) -->
                     <div class="bg-white rounded-2xl shadow-lg p-6 border-t-4 border-yellow-500">
                         <h3 class="text-xl font-bold text-slate-800 mb-4">⚡ Electrical Power</h3>
                         <div class="space-y-4">
                             <div class="flex justify-between items-center border-b border-slate-100 pb-2">
-                                <span class="text-sm text-slate-600">Voltage</span>
+                                <span class="text-sm text-slate-600">Voltage (All Models)</span>
                                 <span class="font-bold text-slate-800">220 VAC (Single Phase)</span>
                             </div>
-                            <div class="flex justify-between items-center border-b border-slate-100 pb-2">
-                                <span class="text-sm text-slate-600">Outlet Type</span>
-                                <span class="font-bold text-slate-800">Hospital Grade</span>
+                            <!-- OmniTom Specific -->
+                            <div class="flex justify-between items-center border-b border-slate-100 pb-2 bg-yellow-50 px-2 rounded">
+                                <span class="text-sm font-bold text-yellow-900">OmniTom Current</span>
+                                <span class="font-bold text-yellow-900">16 Amps</span>
                             </div>
                             <div class="flex justify-between items-center border-b border-slate-100 pb-2">
                                 <span class="text-sm text-slate-600">BodyTom Current</span>
-                                <span class="font-bold text-yellow-600">30 Amps (Dedicated)</span>
+                                <span class="font-bold text-slate-800">30 Amps (Dedicated)</span>
+                            </div>
+                            <div class="flex justify-between items-center border-b border-slate-100 pb-2">
+                                <span class="text-sm text-slate-600">CereTom Current</span>
+                                <span class="font-bold text-slate-800">~10 Amps</span>
                             </div>
                              <div class="flex justify-between items-center">
                                 <span class="text-sm text-slate-600">Grounding</span>
@@ -286,6 +198,73 @@
                 </div>
             </div>
 
+            <!-- Section 4: Room Dimensions -->
+            <div class="lg:col-span-6 bg-white rounded-2xl shadow-lg p-6 border-t-4 border-indigo-500">
+                <div class="mb-4">
+                    <h3 class="text-xl font-bold text-slate-800 mb-1">Minimum Room Area</h3>
+                    <p class="text-xs text-slate-500">Operational footprint including safety zones.</p>
+                </div>
+                <div class="chart-container" style="height: 250px;">
+                    <canvas id="roomSizeChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Section 5: Access Dimensions -->
+            <div class="lg:col-span-6 bg-white rounded-2xl shadow-lg p-6 border-t-4 border-indigo-500">
+                 <div class="mb-4">
+                    <h3 class="text-xl font-bold text-slate-800 mb-1">Doorway Dimensions</h3>
+                    <p class="text-xs text-slate-500">Clearance for scanner transport.</p>
+                </div>
+                <div class="flex items-end justify-center h-64 bg-slate-50 rounded-xl border border-slate-100 relative overflow-hidden">
+                    <div class="door-frame w-40 h-56 bg-white relative flex flex-col justify-end items-center shadow-inner">
+                        <div class="absolute top-0 w-full text-center border-b border-dashed border-slate-400 py-1">
+                            <span class="bg-white px-1 text-xs font-bold text-slate-700">Min 1.2m</span>
+                        </div>
+                        <div class="absolute left-0 h-full flex items-center border-r border-dashed border-slate-400 pl-1">
+                             <span class="bg-white px-1 text-xs font-bold text-slate-700 -rotate-90">Min 2.1m</span>
+                        </div>
+                        <div class="w-28 h-32 bg-indigo-500 opacity-20 rounded-t-lg mx-auto mb-0"></div>
+                        <div class="text-[10px] text-slate-400 font-bold mb-1">SCANNER</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 6: Environmental -->
+            <div class="lg:col-span-12 bg-white rounded-2xl shadow-lg p-6 border-t-4 border-emerald-500">
+                <h3 class="text-xl font-bold text-slate-800 mb-6 flex items-center">
+                    <span class="bg-emerald-100 text-emerald-600 rounded-lg px-3 py-1 mr-3 text-lg">03</span>
+                    Environmental Control
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-bold text-slate-700">Temperature</span>
+                            <span class="font-bold text-emerald-600">18°C - 24°C</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-8 relative overflow-hidden shadow-inner">
+                            <div class="absolute top-0 left-0 h-full w-full bg-gradient-to-r from-blue-300 via-emerald-400 to-red-300"></div>
+                            <div class="absolute top-0 bottom-0 left-[35%] w-[30%] bg-white opacity-30 border-x-2 border-white"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <span class="text-xs font-bold text-white drop-shadow-md">Optimal Zone</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-bold text-slate-700">Humidity</span>
+                            <span class="font-bold text-blue-600">30% - 70%</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-8 relative overflow-hidden shadow-inner">
+                            <div class="absolute top-0 left-0 h-full w-full bg-gradient-to-r from-slate-300 via-blue-400 to-blue-800"></div>
+                            <div class="absolute top-0 bottom-0 left-[30%] w-[40%] bg-white opacity-30 border-x-2 border-white"></div>
+                             <div class="absolute inset-0 flex items-center justify-center">
+                                <span class="text-xs font-bold text-white drop-shadow-md">Non-Condensing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
 
         <footer class="mt-12 text-center text-slate-400 text-xs">
@@ -295,7 +274,6 @@
     </div>
 
     <script>
-        // Label wrapping utility
         function formatLabel(str, maxLen = 15) {
             if (str.length <= maxLen) return str;
             const words = str.split(' ');
@@ -330,7 +308,6 @@
             }
         };
 
-        // --- Chart 1: System Weights (Context for Floor Load) ---
         const weightCtx = document.getElementById('weightChart').getContext('2d');
         new Chart(weightCtx, {
             type: 'bar',
@@ -340,9 +317,9 @@
                     label: 'Total Weight (kg)',
                     data: [430, 770, 1600],
                     backgroundColor: [
-                        'rgba(59, 130, 246, 0.7)', // Blue
-                        'rgba(99, 102, 241, 0.7)', // Indigo
-                        'rgba(249, 115, 22, 0.8)'  // Orange (High Alert)
+                        'rgba(59, 130, 246, 0.7)',
+                        'rgba(99, 102, 241, 0.7)',
+                        'rgba(249, 115, 22, 0.8)'
                     ],
                     borderColor: [
                         'rgba(59, 130, 246, 1)',
@@ -365,7 +342,6 @@
             }
         });
 
-        // --- Chart 2: Room Area ---
         const roomCtx = document.getElementById('roomSizeChart').getContext('2d');
         new Chart(roomCtx, {
             type: 'bar',
@@ -378,7 +354,7 @@
                     borderColor: 'rgba(99, 102, 241, 1)',
                     borderWidth: 2,
                     borderRadius: 6,
-                    borderDash: [5, 5] // Dashed line style
+                    borderDash: [5, 5]
                 }]
             },
             options: {
